@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PatchPro Privacy Policy · Pop Culture Patches</title>
+<meta name="description" content="Privacy policy for PatchPro, the private eBay listing assistant used by Pop Culture Patches.">
+<style>
+  body { margin: 0; background: #f4f5f7; color: #1f2430; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; background: #fff; min-height: 100vh; box-sizing: border-box; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 4px; color: #1f2a44; }
+  h1 + p { color: #5b6170; margin-top: 0; }
+  h2 { font-size: 20px; margin: 30px 0 8px; color: #1f2a44; border-bottom: 1px solid #e3e6ec; padding-bottom: 4px; }
+  ul { padding-left: 22px; } li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0 14px; font-size: 15px; }
+  th, td { border: 1px solid #e3e6ec; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4f5f7; }
+  code { font-size: 14px; background: #f4f5f7; padding: 1px 4px; border-radius: 4px; word-break: break-all; }
+  a { color: #c9502a; }
+</style>
+</head>
+<body>
+<main>
+<h1>PatchPro Privacy Policy</h1>
+<p>Pop Culture Patches · Effective December 10, 2026</p>
+<h2>About PatchPro</h2>
+<p>PatchPro is a private listing assistant used by Pop Culture Patches to prepare its own eBay listings. It is not offered to the public and has one user: the owner of Pop Culture Patches.</p>
+<p>PatchPro runs on the owner's Mac. The owner uses it from that Mac and from an iPhone on the same home Wi-Fi network. PatchPro has no online service of its own. This policy and the images used in the owner's eBay listing descriptions are published on the owner's GitHub Pages site.</p>
+<p><strong>Current status.</strong> PatchPro connects to eBay's Sandbox (eBay's test environment) and to eBay's live marketplace (Production), only for the owner's own eBay account. It uses that connection only to upload photos. PatchPro does not create, publish or change eBay listings itself: listings are created when the owner uploads a PatchPro listing file in eBay Seller Hub.</p>
+<h2>Information PatchPro handles</h2>
+<ul>
+<li><strong>Listing details</strong> the owner enters: product name, franchise, eBay title, price, quantity, SKU, store category and internal notes.</li>
+<li><strong>Product photos</strong> the owner takes or chooses, the white-background Photo 1 that PatchPro makes from them on the Mac with Apple's built-in cut-out (nothing is sent anywhere for this), plus small preview copies.</li>
+<li><strong>Settings</strong>: listing defaults, store categories and the standard description template.</li>
+<li><strong>eBay connection details</strong>: the eBay App ID and RuName, connection dates, and the last connection error.</li>
+<li><strong>eBay credentials</strong>: the eBay Cert ID (client secret), the eBay access token and the eBay refresh token.</li>
+<li><strong>Photo upload records</strong>: the eBay web address of each uploaded photo and the expiry date eBay gives it.</li>
+<li><strong>eBay listing files</strong>: the CSV files PatchPro makes for upload to eBay Seller Hub (titles, prices, quantities, SKUs, descriptions, item specifics, store category numbers, the names of the owner's eBay business policies, package weight and size, and photo web addresses), and a record of which listings went into each file. They are saved in the PatchPro folder on the Mac.</li>
+</ul>
+<p>PatchPro does not collect information about eBay buyers. It does not request access to eBay orders, payments, messages or account details. It contains no analytics, advertising or tracking.</p>
+<h2>Where information is stored</h2>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Where it is kept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing details, settings, store categories</td>
+<td>A database file in the PatchPro folder on the Mac, plus automatic backup copies of that file in the same folder</td>
+</tr>
+<tr>
+<td>Original photos and preview copies</td>
+<td>Folders inside the PatchPro folder on the Mac</td>
+</tr>
+<tr>
+<td>eBay App ID, RuName, connection dates, last error</td>
+<td>A file in the PatchPro folder on the Mac (these are not secret)</td>
+</tr>
+<tr>
+<td>eBay photo upload records</td>
+<td>A file in the PatchPro folder on the Mac</td>
+</tr>
+<tr>
+<td>eBay Cert ID, access token, refresh token</td>
+<td>The Mac's macOS Keychain only</td>
+</tr>
+<tr>
+<td>Unsent form entries and the listing in progress</td>
+<td>Temporarily in Safari's storage on the iPhone or Mac, until the Mac confirms they are saved</td>
+</tr>
+</tbody>
+</table>
+<p>PatchPro is designed to keep the eBay Cert ID and tokens only in macOS Keychain, and never in its database, its files, its screens or its logs. If macOS Keychain isn't available, PatchPro refuses to save them. This was tested on the owner's Mac with a live eBay Sandbox connection on December 9, 2026: macOS Keychain held exactly three PatchPro entries (the Cert ID, the access token and the refresh token), and none of them appeared in PatchPro's connection file. eBay Production uses its own, separate Keychain entries and connection file.</p>
+<h2>Information that leaves the Mac</h2>
+<p>Not all information stays on the Mac. Information leaves it in these ways:</p>
+<ul>
+<li><strong>Photos uploaded to eBay.</strong> When the owner uploads a photo to eBay from PatchPro, that photo is sent to eBay Picture Services and stored by eBay. Anyone who has the photo's eBay web address can view it. PatchPro uploads a listing's photos when the owner makes an eBay listing file: Photo 1, the ruler photo, and the four standard photos used on every listing. Photos already uploaded are reused until close to eBay's expiry date. Photos uploaded while PatchPro uses Sandbox go to eBay's test system; photos uploaded through Production go to eBay's live picture service.</li>
+<li><strong>Connecting to eBay.</strong> To connect, the owner signs in on eBay's own sign-in page. PatchPro then sends eBay the App ID, the Cert ID and a one-time sign-in code, and receives tokens back. When the access token expires, PatchPro sends the refresh token to eBay to get a new one. All of these exchanges with eBay use encrypted connections (HTTPS).</li>
+<li><strong>Between the iPhone and the Mac.</strong> Photos and listing details travel from the iPhone to the Mac over the owner's home Wi-Fi network. This connection is not encrypted, so other devices on the same network could, in principle, see this traffic.</li>
+<li><strong>Owner's backups and syncing.</strong> If the Mac's Documents folder is backed up (for example with Time Machine) or synced (for example to iCloud Drive), PatchPro's files are included in those copies. The owner controls these, not PatchPro.</li>
+</ul>
+<p>PatchPro doesn't send listing details to eBay itself. Listing information reaches eBay only when the owner uploads a PatchPro listing file in eBay Seller Hub or enters it on eBay directly.</p>
+<p><strong>Third parties.</strong> eBay is the only outside service PatchPro communicates with. PatchPro does not sell, rent or share information with anyone else. When PatchPro is set up or updated, it downloads software components from the Python Package Index; no listing information or credentials are sent there.</p>
+<p>eBay's handling of photos and account information is covered by eBay's own privacy notice.</p>
+<h2>eBay permission</h2>
+<p>PatchPro requests one eBay permission: <code>https://api.ebay.com/oauth/api_scope/sell.inventory</code>.</p>
+<p>On eBay's own sign-in screen, this permission is described as "View and manage your inventory and offers." PatchPro's eBay page uses the same wording.</p>
+<p>This permission is broader than photo uploads. eBay also uses it for managing a seller's inventory and offers, which can include creating and changing listings. PatchPro uses it only to upload photos to eBay. PatchPro does not create, change or publish eBay listings.</p>
+<p>PatchPro does not request any other eBay permission, such as access to orders, payments, marketing or account settings.</p>
+<h2>Security, retention and disconnecting</h2>
+<p><strong>Security.</strong> PatchPro keeps eBay credentials in macOS Keychain, accepts eBay keys and sign-in codes only from the Mac itself, and uses encrypted connections to eBay. PatchPro does not encrypt its own database or photo folders; they rely on the Mac's own protections, such as the owner's login and FileVault if it is turned on. The iPhone-to-Mac connection on the home network is not encrypted. No system is completely secure, and PatchPro makes no guarantee that information can never be accessed without permission.</p>
+<p><strong>How long information is kept.</strong></p>
+<ul>
+<li>Listing details, photos, settings and database backups stay on the Mac until the owner deletes them. PatchPro does not have a built-in feature for deleting listings or photos.</li>
+<li>The eBay access token lasts about 2 hours and is replaced automatically. The refresh token lasts about 18 months, unless the owner disconnects sooner.</li>
+<li>Photos uploaded to eBay stay on eBay until the expiry date eBay gives them. PatchPro cannot delete photos from eBay.</li>
+</ul>
+<p><strong>Disconnecting.</strong> PatchPro's Disconnect button deletes the eBay tokens from the Mac's Keychain. The owner can also choose to delete the saved App ID, RuName and Cert ID. Disconnecting does not revoke PatchPro's authorization on eBay's side, and it does not delete photos already uploaded to eBay. To withdraw the authorization at eBay as well, the owner must remove PatchPro's access through their eBay account.</p>
+<h2>Changes and contact</h2>
+<p>This policy describes PatchPro as it works today. It will be updated before PatchPro sends listing details to eBay through eBay's programming interfaces, requests any other eBay permission, or works with any other outside service.</p>
+<p>Questions about this policy: <a href="mailto:apcore100@gmail.com">apcore100@gmail.com</a></p>
+<p>Effective date: December 10, 2026</p>
+</main>
+</body>
+</html>
